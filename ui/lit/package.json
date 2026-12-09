@@ -66,7 +66,7 @@
               ],
     "funding":  {
                     "type":  "github",
-                    "url":  "https://github.com/sponsors/devgrrl"
+                    "url":  "https://github.com/sponsors/rpwalsh"
                 },
     "scripts":  {
                     "build":  "tsc -p tsconfig.build.json \u0026\u0026 tsc -p tsconfig.cjs.json \u0026\u0026 node ../../tools/build-ui-css.mjs lit \u0026\u0026 node ../../tools/finalize-output.mjs .",
@@ -86,16 +86,16 @@
                      "design-system",
                      "risklab"
                  ],
-    "author":  "Sarah M Walsh",
+    "author":  "Ryan P. Walsh",
     "license":  "Apache-2.0",
     "repository":  {
                        "type":  "git",
-                       "url":  "https://github.com/devgrrl/risklab-ui",
+                       "url":  "https://github.com/rpwalsh/risklab-ui",
                        "directory":  "ui/lit"
                    },
-    "homepage":  "https://devgrrl.github.io/",
+    "homepage":  "https://rpwalsh.github.io/",
     "bugs":  {
-                 "url":  "https://github.com/devgrrl/risklab-ui/issues"
+                 "url":  "https://github.com/rpwalsh/risklab-ui/issues"
              },
     "peerDependencies":  {
                              "lit":  "\u003e=3.0.0"
